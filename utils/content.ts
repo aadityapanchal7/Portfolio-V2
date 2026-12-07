@@ -63,7 +63,7 @@ export const now = [
 export const story = [
   "17 and really passionate about building, whether it be startups or side projects ",
   "taught myself how to code at 13 and its insane to see where it's taken me and how many incredible people i've met",
-  "someday i see myself in san francisco going on side quests with people who also share my endeavor of changing the world :)", // <-- have fun here
+  "someday i see myself going on side quests with people who also share my endeavor of changing the world :)", // <-- have fun here
 ];
 
 /* -- 02 / work -------------------------------------------------------------
