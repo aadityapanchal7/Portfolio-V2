@@ -23,6 +23,7 @@ export const cyclingWords = [
 ];
 
 export const socials = [
+  { label: "scholar", url: "https://scholar.google.com/citations?user=wrbLsJAAAAAJ&hl=en" },
   { label: "github", url: "https://github.com/aadityapanchal7" },
   { label: "linkedin", url: "https://www.linkedin.com/in/aaditya-panchal-3968202b5/" },
   { label: "email", url: "mailto:aadityapanchal289@gmail.com" },
